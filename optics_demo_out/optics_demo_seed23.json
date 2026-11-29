@@ -1,0 +1,60 @@
+{
+  "seed": 23,
+  "severity": 0.8469665403286821,
+  "image": "synthetic",
+  "field_geometry": {
+    "cy": 255.50217815660974,
+    "cx": 255.5015999862613,
+    "radius": 235.80762436265755,
+    "fallback": false
+  },
+  "zoom_crop_centre_xy": [
+    388.7302312840445,
+    122.26976871595542
+  ],
+  "params": {
+    "version": "optics-v1",
+    "order": [
+      "illumination",
+      "defocus",
+      "chromatic",
+      "glare"
+    ],
+    "illumination": {
+      "severity": 0.8469665403286821,
+      "hotspot_offset": 0.28677716817967724,
+      "hotspot_angle": 4.030400868591656,
+      "alpha": 0.3773093816623738,
+      "power": 2.1533455213345873,
+      "peak_gain": 1.1869182494880826
+    },
+    "defocus": {
+      "severity": 0.8469665403286821,
+      "sigma_max_px": 2.3737666139329656,
+      "r_sharp": 0.6058170366346229,
+      "gamma": 1.7165846359235828
+    },
+    "chromatic": {
+      "severity": 0.8469665403286821,
+      "red_shift_px": 1.2754276717706567,
+      "blue_shift_px": -1.1802912962455079,
+      "cubic": 0.03192687657184601,
+      "centre_offset": 0.04546661659115582,
+      "centre_angle": 1.8940868171817933
+    },
+    "glare": {
+      "severity": 0.8469665403286821,
+      "spots": [
+        {
+          "x": -0.39812080671202965,
+          "y": -0.3778059598839416,
+          "core_radius": 0.020328421885123075,
+          "aspect": 1.2987264669813043,
+          "angle": 2.341596771492784,
+          "halo_scale": 3.17401492443109,
+          "halo_amp": 0.24244884320082508
+        }
+      ]
+    }
+  }
+}

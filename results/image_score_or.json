@@ -1,0 +1,8 @@
+{
+ "or_per_sd": 1.4773284733098533,
+ "or_lo": 1.1899740924953144,
+ "or_hi": 1.8340730540405574,
+ "p_value": 0.0004062566502123839,
+ "n": 2903,
+ "note": "out-of-fold clean image score, z-scored within each test fold; Wald 95% CI; adjusted for age and sex"
+}

@@ -1,0 +1,12 @@
+.venv/
+data
+cache/
+finetune_out/
+smoke_out/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.log
+.DS_Store
+.env

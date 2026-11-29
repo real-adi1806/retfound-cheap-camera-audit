@@ -1,0 +1,28 @@
+{
+ "config": {
+  "unfrozen_blocks": 4,
+  "blr": 0.005,
+  "layer_decay": 0.65,
+  "weight_decay": 0.05,
+  "drop_path": 0.2,
+  "min_lr": 1e-06,
+  "head_init_std": 2e-05,
+  "batch": 32,
+  "max_epochs": 15,
+  "warmup_epochs": 1,
+  "patience": 3,
+  "max_rotation_deg": 10.0,
+  "resize": 256,
+  "crop": 224,
+  "seed": 20261031
+ },
+ "conditions": [
+  "clean",
+  "mild",
+  "moderate",
+  "severe",
+  "extreme"
+ ],
+ "n_boot": 1000,
+ "torch": "2.15.0"
+}
