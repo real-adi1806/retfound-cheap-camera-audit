@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "retfound-cheap-camera-audit: does a retinal foundation model keep its calibration on cheap-camera photos?"
+title: "retfound-cheap-camera-audit: does a retinal foundation model keep its calibration on simulated cheap-camera photos?"
 authors:
   - family-names: Krishnan
     given-names: Adithya
