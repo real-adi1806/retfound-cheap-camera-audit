@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "retfound-cheap-camera-audit: does a retinal foundation model keep its calibration on cheap-camera photos?"
+authors:
+  - family-names: Krishnan
+    given-names: Adithya
+    orcid: "https://orcid.org/0009-0009-5657-8227"
+version: 0.1.0
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/real-adi1806/retfound-cheap-camera-audit"
+keywords:
+  - retinal imaging
+  - foundation models
+  - calibration
+  - dataset shift
+  - fundus photography
