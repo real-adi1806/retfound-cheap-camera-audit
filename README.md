@@ -1,6 +1,12 @@
 # retfound-cheap-camera-audit
 
+[![tests](https://github.com/real-adi1806/retfound-cheap-camera-audit/actions/workflows/tests.yml/badge.svg)](https://github.com/real-adi1806/retfound-cheap-camera-audit/actions/workflows/tests.yml) ![licence MIT](https://img.shields.io/badge/licence-MIT-blue)
+
 **Does a retinal foundation model keep its calibration on simulated cheap-camera photos?** This audit trains on clean fundus photos only, then scores every held-out patient at five simulated camera quality tiers and at each camera artefact on its own. The model is frozen RETFound plus age and sex, predicting a thick carotid wall (CIMT 0.9 mm or more) in 2,903 patients from the public China-Fundus-CIMT dataset.
+
+![The same eye at the five simulated camera tiers, from clean to extreme](results/fig0_camera_tiers.png)
+
+*One patient's photo at each simulated camera tier (cropped from `qa/tiers_contact_sheet.png`). Every held-out patient was scored at every tier.*
 
 ![Calibration curves for frozen RETFound plus age and sex at each simulated camera tier](results/fig1_calibration_curves.png)
 
