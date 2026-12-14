@@ -1,6 +1,6 @@
 # retfound-cheap-camera-audit
 
-[![tests](https://github.com/real-adi1806/retfound-cheap-camera-audit/actions/workflows/tests.yml/badge.svg)](https://github.com/real-adi1806/retfound-cheap-camera-audit/actions/workflows/tests.yml) ![licence MIT](https://img.shields.io/badge/licence-MIT-blue)
+[![tests](https://github.com/real-adi1806/retfound-cheap-camera-audit/actions/workflows/tests.yml/badge.svg)](https://github.com/real-adi1806/retfound-cheap-camera-audit/actions/workflows/tests.yml) ![licence CC BY-NC 4.0](https://img.shields.io/badge/licence-CC%20BY--NC%204.0-lightgrey)
 
 **Does a retinal foundation model keep its calibration on simulated cheap-camera photos?** This audit trains on clean fundus photos only, then scores every held-out patient at five simulated camera quality tiers and at each camera artefact on its own. The model is frozen RETFound plus age and sex, predicting a thick carotid wall (CIMT 0.9 mm or more) in 2,903 patients from the public China-Fundus-CIMT dataset.
 
@@ -159,6 +159,8 @@ and vignetting touch every pixel; that says nothing about what the model is sens
 
 ## Licences
 
+- This repository: CC BY-NC 4.0 (`LICENSE`), the same licence as RETFound, because `encoders.py` builds
+  the model the way RETFound's own `models_vit.py` does. Copyright 2026 Adithya Krishnan. Research use, non-commercial.
 - RETFound weights: CC BY-NC 4.0 (Hugging Face model card; the code repository LICENSE is the CC BY-NC 4.0
   text too). **Non-commercial. The weights cannot ship in a paid product.** This audit is research use.
 - China-Fundus-CIMT: the Figshare deposit is CC0 1.0; the Scientific Data paper is CC BY-NC-ND 4.0.
